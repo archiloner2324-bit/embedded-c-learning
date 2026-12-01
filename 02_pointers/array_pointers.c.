@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main ()
+{
+   int values [3]= {10,20,30};
+   int *ptr = values ; /* для массива не нужен знак &,
+   для передачи адреса, передается первое [0]*/
+   
+   printf (" Первый элемент values=%d\n", *ptr);
+   printf (" Второй элемент values=%d\n", *(ptr+1));
+   
+   *(ptr+2)=99; // изменили значение в массиве values [2]
+   printf(" Третий элемент values=%d\n", *(ptr +2));
+
+
+  
+  return 0;
+  }
+  
